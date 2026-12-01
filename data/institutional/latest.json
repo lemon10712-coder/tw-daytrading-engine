@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
   "requested_date": "2026-12-01",
-  "resolved_date": "2026-11-30",
-  "generated_at_taipei": "2026-12-01 14:30:49",
-  "is_data_stale_vs_request": true,
+  "resolved_date": "2026-12-01",
+  "generated_at_taipei": "2026-12-01 15:00:57",
+  "is_data_stale_vs_request": false,
   "market": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "settled": true,
     "source": "TWSE BFI82U（上市，全市場彙總）",
     "currency": "TWD",
     "foreign": {
-      "buy": 563395429672,
-      "sell": 529140798842,
-      "net": 34254630830
+      "buy": 395311934538,
+      "sell": 393613748892,
+      "net": 1698185646
     },
     "trust": {
-      "buy": 46693896620,
-      "sell": 34257173343,
-      "net": 12436723277
+      "buy": 59511835532,
+      "sell": 35678985032,
+      "net": 23832850500
     },
     "dealer": {
-      "buy": 38710310911,
-      "sell": 31716932389,
-      "net": 6993378522,
+      "buy": 14807668864,
+      "sell": 14607937214,
+      "net": 199731650,
       "self": {
-        "buy": 8081861989,
-        "sell": 7655407081,
-        "net": 426454908
+        "buy": 10479313266,
+        "sell": 11613407073,
+        "net": -1134093807
       },
       "hedge": {
-        "buy": 30628448922,
-        "sell": 24061525308,
-        "net": 6566923614
+        "buy": 4328355598,
+        "sell": 2994530141,
+        "net": 1333825457
       }
     },
     "foreignDealer": {
@@ -40,539 +40,24 @@
       "net": 0
     },
     "total": {
-      "buy": 648799637203,
-      "sell": 595114904574,
-      "net": 53684732629
+      "buy": 469631438934,
+      "sell": 443900671138,
+      "net": 25730767796
     },
     "validation": {
       "rule": "自營商(自行+避險) + 投信 + 外資及陸資(不含外資自營商) 應等於合計",
-      "reconstructed_total": 53684732629,
-      "official_total": 53684732629,
+      "reconstructed_total": 25730767796,
+      "official_total": 25730767796,
       "matches": true
     }
   },
   "tracked_stocks": {
-    "date": "2026-11-30",
-    "settled": true,
-    "source": "TWSE T86（上市，個股別）",
-    "unit": "shares",
-    "stocks": {
-      "1216": {
-        "name": "統一",
-        "foreignNet": -7621158,
-        "trustNet": 7031000,
-        "dealerNet": 107579,
-        "totalNet": -482579
-      },
-      "1301": {
-        "name": "台塑",
-        "foreignNet": 6532808,
-        "trustNet": -1850000,
-        "dealerNet": 287147,
-        "totalNet": 4969955
-      },
-      "1303": {
-        "name": "南亞",
-        "foreignNet": 1831293,
-        "trustNet": 1705012,
-        "dealerNet": 410484,
-        "totalNet": 3946789
-      },
-      "1326": {
-        "name": "台化",
-        "foreignNet": 3647211,
-        "trustNet": 65000,
-        "dealerNet": 175824,
-        "totalNet": 3888035
-      },
-      "1503": {
-        "name": "士電",
-        "foreignNet": 218970,
-        "trustNet": -2216,
-        "dealerNet": 31641,
-        "totalNet": 248395
-      },
-      "1513": {
-        "name": "中興電",
-        "foreignNet": 735325,
-        "trustNet": -10297,
-        "dealerNet": 655,
-        "totalNet": 725683
-      },
-      "1514": {
-        "name": "亞力",
-        "foreignNet": 257806,
-        "trustNet": -1000,
-        "dealerNet": 10588,
-        "totalNet": 267394
-      },
-      "1519": {
-        "name": "華城",
-        "foreignNet": 40700,
-        "trustNet": 266832,
-        "dealerNet": 69763,
-        "totalNet": 377295
-      },
-      "1597": {
-        "name": "直得",
-        "foreignNet": 264615,
-        "trustNet": 0,
-        "dealerNet": 4667,
-        "totalNet": 269282
-      },
-      "1605": {
-        "name": "華新",
-        "foreignNet": 3724583,
-        "trustNet": 3351,
-        "dealerNet": 109727,
-        "totalNet": 3837661
-      },
-      "1609": {
-        "name": "大亞",
-        "foreignNet": 84360,
-        "trustNet": 0,
-        "dealerNet": -27156,
-        "totalNet": 57204
-      },
-      "1612": {
-        "name": "宏泰",
-        "foreignNet": 27838,
-        "trustNet": 0,
-        "dealerNet": -32853,
-        "totalNet": -5015
-      },
-      "1795": {
-        "name": "美時",
-        "foreignNet": 122672,
-        "trustNet": 0,
-        "dealerNet": 31809,
-        "totalNet": 154481
-      },
-      "2002": {
-        "name": "中鋼",
-        "foreignNet": 22132889,
-        "trustNet": 99809,
-        "dealerNet": -916132,
-        "totalNet": 21316566
-      },
-      "2014": {
-        "name": "中鴻",
-        "foreignNet": -20102,
-        "trustNet": 0,
-        "dealerNet": 7000,
-        "totalNet": -13102
-      },
-      "2049": {
-        "name": "上銀",
-        "foreignNet": 139381,
-        "trustNet": 0,
-        "dealerNet": 195702,
-        "totalNet": 335083
-      },
-      "2231": {
-        "name": "為升",
-        "foreignNet": 45000,
-        "trustNet": 0,
-        "dealerNet": 2025,
-        "totalNet": 47025
-      },
-      "2303": {
-        "name": "聯電",
-        "foreignNet": 12241503,
-        "trustNet": 19145695,
-        "dealerNet": 625321,
-        "totalNet": 32012519
-      },
-      "2308": {
-        "name": "台達電",
-        "foreignNet": -1451295,
-        "trustNet": 100978,
-        "dealerNet": -40660,
-        "totalNet": -1390977
-      },
-      "2313": {
-        "name": "華通",
-        "foreignNet": -1798041,
-        "trustNet": 2884962,
-        "dealerNet": -459407,
-        "totalNet": 627514
-      },
-      "2317": {
-        "name": "鴻海",
-        "foreignNet": 4027275,
-        "trustNet": -614899,
-        "dealerNet": -66472,
-        "totalNet": 3345904
-      },
-      "2327": {
-        "name": "國巨*",
-        "foreignNet": 3672258,
-        "trustNet": -1209609,
-        "dealerNet": 182142,
-        "totalNet": 2644791
-      },
-      "2330": {
-        "name": "台積電",
-        "foreignNet": 3663783,
-        "trustNet": 1292673,
-        "dealerNet": 145275,
-        "totalNet": 5101731
-      },
-      "2337": {
-        "name": "旺宏",
-        "foreignNet": 1910753,
-        "trustNet": 2000,
-        "dealerNet": 415953,
-        "totalNet": 2328706
-      },
-      "2344": {
-        "name": "華邦電",
-        "foreignNet": 8165968,
-        "trustNet": -1902869,
-        "dealerNet": -615970,
-        "totalNet": 5647129
-      },
-      "2345": {
-        "name": "智邦",
-        "foreignNet": -2362195,
-        "trustNet": 1432655,
-        "dealerNet": 54442,
-        "totalNet": -875098
-      },
-      "2356": {
-        "name": "英業達",
-        "foreignNet": 6393014,
-        "trustNet": -6874078,
-        "dealerNet": 32360,
-        "totalNet": -448704
-      },
-      "2359": {
-        "name": "所羅門",
-        "foreignNet": 164341,
-        "trustNet": 0,
-        "dealerNet": 5008,
-        "totalNet": 169349
-      },
-      "2368": {
-        "name": "金像電",
-        "foreignNet": 78940,
-        "trustNet": 456807,
-        "dealerNet": 197251,
-        "totalNet": 732998
-      },
-      "2376": {
-        "name": "技嘉",
-        "foreignNet": 352416,
-        "trustNet": -1440050,
-        "dealerNet": -311164,
-        "totalNet": -1398798
-      },
-      "2379": {
-        "name": "瑞昱",
-        "foreignNet": 1396988,
-        "trustNet": -1311154,
-        "dealerNet": 152709,
-        "totalNet": 238543
-      },
-      "2382": {
-        "name": "廣達",
-        "foreignNet": -29299,
-        "trustNet": -1408306,
-        "dealerNet": 101378,
-        "totalNet": -1336227
-      },
-      "2408": {
-        "name": "南亞科",
-        "foreignNet": 8205737,
-        "trustNet": -1465748,
-        "dealerNet": 95912,
-        "totalNet": 6835901
-      },
-      "2409": {
-        "name": "友達",
-        "foreignNet": 14134315,
-        "trustNet": -7143,
-        "dealerNet": 2002144,
-        "totalNet": 16129316
-      },
-      "2454": {
-        "name": "聯發科",
-        "foreignNet": 1416643,
-        "trustNet": 650869,
-        "dealerNet": -58514,
-        "totalNet": 2008998
-      },
-      "2455": {
-        "name": "全新",
-        "foreignNet": 16542,
-        "trustNet": 369000,
-        "dealerNet": -18035,
-        "totalNet": 367507
-      },
-      "2492": {
-        "name": "華新科",
-        "foreignNet": 2352655,
-        "trustNet": 325000,
-        "dealerNet": -82840,
-        "totalNet": 2594815
-      },
-      "2542": {
-        "name": "興富發",
-        "foreignNet": 1177126,
-        "trustNet": -156000,
-        "dealerNet": 30760,
-        "totalNet": 1051886
-      },
-      "2548": {
-        "name": "華固",
-        "foreignNet": 408996,
-        "trustNet": 0,
-        "dealerNet": -38348,
-        "totalNet": 370648
-      },
-      "2603": {
-        "name": "長榮",
-        "foreignNet": 20910949,
-        "trustNet": -20319999,
-        "dealerNet": 160763,
-        "totalNet": 751713
-      },
-      "2609": {
-        "name": "陽明",
-        "foreignNet": -250298,
-        "trustNet": -28000,
-        "dealerNet": -24579,
-        "totalNet": -302877
-      },
-      "2615": {
-        "name": "萬海",
-        "foreignNet": -13405091,
-        "trustNet": -150207,
-        "dealerNet": 329552,
-        "totalNet": -13225746
-      },
-      "2634": {
-        "name": "漢翔",
-        "foreignNet": 382032,
-        "trustNet": 2000,
-        "dealerNet": -107003,
-        "totalNet": 277029
-      },
-      "2731": {
-        "name": "雄獅",
-        "foreignNet": 53001,
-        "trustNet": 0,
-        "dealerNet": -2260,
-        "totalNet": 50741
-      },
-      "2881": {
-        "name": "富邦金",
-        "foreignNet": 5048703,
-        "trustNet": -8196582,
-        "dealerNet": -319227,
-        "totalNet": -3467106
-      },
-      "2882": {
-        "name": "國泰金",
-        "foreignNet": 24853952,
-        "trustNet": -24671596,
-        "dealerNet": -320513,
-        "totalNet": -138157
-      },
-      "2891": {
-        "name": "中信金",
-        "foreignNet": 14795982,
-        "trustNet": -25157644,
-        "dealerNet": 330923,
-        "totalNet": -10030739
-      },
-      "2912": {
-        "name": "統一超",
-        "foreignNet": 924945,
-        "trustNet": -1201006,
-        "dealerNet": -46000,
-        "totalNet": -322061
-      },
-      "3017": {
-        "name": "奇鋐",
-        "foreignNet": -488743,
-        "trustNet": 636263,
-        "dealerNet": -83076,
-        "totalNet": 64444
-      },
-      "3026": {
-        "name": "禾伸堂",
-        "foreignNet": 565473,
-        "trustNet": -1400000,
-        "dealerNet": -82442,
-        "totalNet": -916969
-      },
-      "3037": {
-        "name": "欣興",
-        "foreignNet": -135024,
-        "trustNet": 479091,
-        "dealerNet": 82318,
-        "totalNet": 426385
-      },
-      "3056": {
-        "name": "富華新",
-        "foreignNet": -190793,
-        "trustNet": 0,
-        "dealerNet": 37000,
-        "totalNet": -153793
-      },
-      "3189": {
-        "name": "景碩",
-        "foreignNet": 1602361,
-        "trustNet": -569500,
-        "dealerNet": 178794,
-        "totalNet": 1211655
-      },
-      "3231": {
-        "name": "緯創",
-        "foreignNet": 3185075,
-        "trustNet": -82742,
-        "dealerNet": 197248,
-        "totalNet": 3299581
-      },
-      "3443": {
-        "name": "創意",
-        "foreignNet": -106054,
-        "trustNet": 2409,
-        "dealerNet": -38411,
-        "totalNet": -142056
-      },
-      "3481": {
-        "name": "群創",
-        "foreignNet": 22982945,
-        "trustNet": 1226530,
-        "dealerNet": 2232215,
-        "totalNet": 26441690
-      },
-      "3661": {
-        "name": "世芯-KY",
-        "foreignNet": 528644,
-        "trustNet": 73000,
-        "dealerNet": 58877,
-        "totalNet": 660521
-      },
-      "3665": {
-        "name": "貿聯-KY",
-        "foreignNet": -775115,
-        "trustNet": 672217,
-        "dealerNet": 19668,
-        "totalNet": -83230
-      },
-      "4977": {
-        "name": "眾達-KY",
-        "foreignNet": 841363,
-        "trustNet": 0,
-        "dealerNet": 31085,
-        "totalNet": 872448
-      },
-      "5388": {
-        "name": "中磊",
-        "foreignNet": 565500,
-        "trustNet": -1000,
-        "dealerNet": -20432,
-        "totalNet": 544068
-      },
-      "5706": {
-        "name": "鳳凰",
-        "foreignNet": -23000,
-        "trustNet": 0,
-        "dealerNet": 0,
-        "totalNet": -23000
-      },
-      "6285": {
-        "name": "啟碁",
-        "foreignNet": -3757327,
-        "trustNet": 3687750,
-        "dealerNet": -163133,
-        "totalNet": -232710
-      },
-      "6446": {
-        "name": "藥華藥",
-        "foreignNet": 304628,
-        "trustNet": 134997,
-        "dealerNet": -14224,
-        "totalNet": 425401
-      },
-      "6472": {
-        "name": "保瑞",
-        "foreignNet": 33762,
-        "trustNet": 0,
-        "dealerNet": -2621,
-        "totalNet": 31141
-      },
-      "6669": {
-        "name": "緯穎",
-        "foreignNet": -1017243,
-        "trustNet": 598381,
-        "dealerNet": -50047,
-        "totalNet": -468909
-      },
-      "6770": {
-        "name": "力積電",
-        "foreignNet": 9984768,
-        "trustNet": -3164,
-        "dealerNet": 1260243,
-        "totalNet": 11241847
-      },
-      "6830": {
-        "name": "汎銓",
-        "foreignNet": 185876,
-        "trustNet": 0,
-        "dealerNet": 5840,
-        "totalNet": 191716
-      },
-      "8046": {
-        "name": "南電",
-        "foreignNet": 562164,
-        "trustNet": -2398065,
-        "dealerNet": 135432,
-        "totalNet": -1700469
-      },
-      "0050": {
-        "name": "元大台灣50",
-        "foreignNet": 42643203,
-        "trustNet": 5617000,
-        "dealerNet": 12274354,
-        "totalNet": 60534557
-      },
-      "0056": {
-        "name": "元大高股息",
-        "foreignNet": -2011963,
-        "trustNet": 2426000,
-        "dealerNet": -9820300,
-        "totalNet": -9406263
-      }
-    },
-    "missingCodes": [
-      "5347",
-      "3105",
-      "8086",
-      "3324",
-      "4979",
-      "3363",
-      "3163",
-      "3081",
-      "3552"
-    ],
-    "validation": {
-      "rule": "外陸資買賣超 + 投信買賣超 + 自營商買賣超 應等於三大法人買賣超",
-      "mismatches": []
-    },
-    "missingCodesNote": "查無資料的代號多半是上櫃股票——TWSE T86 只收錄上市股票，上櫃（TPEx）三大法人個股資料尚未串接，是已知功能缺口，不代表查詢失敗。"
+    "date": "2026-12-01",
+    "settled": false,
+    "reason": "TWSE 回應：「很抱歉，沒有符合條件的資料!」（常見原因：非交易日、假日、或當天尚未結算）",
+    "stocks": {}
   },
   "trend": [
-    {
-      "date": "2026-11-03",
-      "foreignNet": -107306720357,
-      "trustNet": 18460158558,
-      "dealerNet": -59054340555,
-      "totalNet": -147900902354
-    },
     {
       "date": "2026-11-04",
       "foreignNet": -149899834076,
@@ -705,44 +190,51 @@
       "trustNet": 12436723277,
       "dealerNet": 6993378522,
       "totalNet": 53684732629
+    },
+    {
+      "date": "2026-12-01",
+      "foreignNet": 1698185646,
+      "trustNet": 23832850500,
+      "dealerNet": 199731650,
+      "totalNet": 25730767796
     }
   ],
   "analysis": {
     "data_point_count": 20,
     "data_limitation_note": null,
-    "headline": "三大法人合計由賣轉買；今日買超方為：外資、投信、自營商。",
+    "headline": "三大法人合計維持買超；已連續 2 個已結算交易日買超；今日買超方為：外資、投信、自營商。",
     "groups": {
       "foreign": {
         "label": "外資",
-        "latest_net": 34254630830,
-        "previous_net": -29628066640,
-        "direction": "由賣轉買",
-        "streak_days": 1,
-        "streak_note": null
+        "latest_net": 1698185646,
+        "previous_net": 34254630830,
+        "direction": "維持買超",
+        "streak_days": 2,
+        "streak_note": "已連續 2 個已結算交易日買超"
       },
       "trust": {
         "label": "投信",
-        "latest_net": 12436723277,
-        "previous_net": 8520616411,
+        "latest_net": 23832850500,
+        "previous_net": 12436723277,
         "direction": "維持買超",
-        "streak_days": 5,
-        "streak_note": "已連續 5 個已結算交易日買超"
+        "streak_days": 6,
+        "streak_note": "已連續 6 個已結算交易日買超"
       },
       "dealer": {
         "label": "自營商",
-        "latest_net": 6993378522,
-        "previous_net": -195078354,
-        "direction": "由賣轉買",
-        "streak_days": 1,
-        "streak_note": null
+        "latest_net": 199731650,
+        "previous_net": 6993378522,
+        "direction": "維持買超",
+        "streak_days": 2,
+        "streak_note": "已連續 2 個已結算交易日買超"
       },
       "total": {
         "label": "三大法人合計",
-        "latest_net": 53684732629,
-        "previous_net": -21302528583,
-        "direction": "由賣轉買",
-        "streak_days": 1,
-        "streak_note": null
+        "latest_net": 25730767796,
+        "previous_net": 53684732629,
+        "direction": "維持買超",
+        "streak_days": 2,
+        "streak_note": "已連續 2 個已結算交易日買超"
       }
     }
   }
