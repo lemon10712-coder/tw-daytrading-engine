@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-01",
   "entry": {
-    "generated_at_taipei": "2026-12-01 10:15:42",
+    "generated_at_taipei": "2026-12-01 10:20:42",
     "sectors": [
       {
         "id": "foundry",
@@ -10,7 +10,7 @@
         "verified": true,
         "classification": "資料不足",
         "reason": "有效樣本數 1 檔，低於門檻 2 檔",
-        "upCount": 1,
+        "upCount": 0,
         "totalCount": 1,
         "pctUp": null,
         "pctAboveVwap": null,
@@ -20,33 +20,33 @@
           {
             "code": "2330",
             "name": "台積電",
-            "price": 2305,
-            "pctChange": 0.010964912280701754,
-            "vwap": 2289.3839926485252,
-            "aboveVwap": true
+            "price": null,
+            "pctChange": null,
+            "vwap": 2289.8398813008603,
+            "aboveVwap": null
           },
           {
             "code": "2303",
             "name": "聯電",
             "price": null,
             "pctChange": null,
-            "vwap": 92.83674562944476,
+            "vwap": 93.01114368491167,
             "aboveVwap": null
           },
           {
             "code": "5347",
             "name": "世界先進",
-            "price": null,
-            "pctChange": null,
-            "vwap": 123.80930177919173,
-            "aboveVwap": null
+            "price": 125,
+            "pctChange": -0.027237354085603113,
+            "vwap": 123.82486269411693,
+            "aboveVwap": true
           },
           {
             "code": "6770",
             "name": "力積電",
             "price": null,
             "pctChange": null,
-            "vwap": 55.59361456179809,
+            "vwap": 55.61100933680949,
             "aboveVwap": null
           }
         ]
@@ -69,7 +69,7 @@
             "name": "南亞科",
             "price": 372,
             "pctChange": 0.09896602658788774,
-            "vwap": 367.28685728617324,
+            "vwap": 367.3238836701141,
             "aboveVwap": true
           },
           {
@@ -77,7 +77,7 @@
             "name": "華邦電",
             "price": null,
             "pctChange": null,
-            "vwap": 121.16805183956473,
+            "vwap": 121.19746940313988,
             "aboveVwap": null
           },
           {
@@ -85,7 +85,7 @@
             "name": "旺宏",
             "price": null,
             "pctChange": null,
-            "vwap": 73.3191803005453,
+            "vwap": 73.38789730286304,
             "aboveVwap": null
           }
         ]
@@ -93,53 +93,6 @@
       {
         "id": "ic_design",
         "name": "IC 設計",
-        "verified": true,
-        "classification": "資料不足",
-        "reason": "有效樣本數 1 檔，低於門檻 2 檔",
-        "upCount": 1,
-        "totalCount": 1,
-        "pctUp": null,
-        "pctAboveVwap": null,
-        "avgReturn": null,
-        "medianReturn": null,
-        "stocks": [
-          {
-            "code": "2454",
-            "name": "聯發科",
-            "price": null,
-            "pctChange": null,
-            "vwap": 4070.34474493058,
-            "aboveVwap": null
-          },
-          {
-            "code": "2379",
-            "name": "瑞昱",
-            "price": null,
-            "pctChange": null,
-            "vwap": 741.2140436416277,
-            "aboveVwap": null
-          },
-          {
-            "code": "3661",
-            "name": "世芯-KY",
-            "price": null,
-            "pctChange": null,
-            "vwap": 4229.322616525942,
-            "aboveVwap": null
-          },
-          {
-            "code": "3443",
-            "name": "創意",
-            "price": 6150,
-            "pctChange": 0.09919571045576407,
-            "vwap": 6043.126110346073,
-            "aboveVwap": true
-          }
-        ]
-      },
-      {
-        "id": "compound_semi",
-        "name": "化合物半導體／砷化鎵",
         "verified": true,
         "classification": "資料不足",
         "reason": "有效樣本數 0 檔，低於門檻 2 檔",
@@ -151,27 +104,74 @@
         "medianReturn": null,
         "stocks": [
           {
+            "code": "2454",
+            "name": "聯發科",
+            "price": null,
+            "pctChange": null,
+            "vwap": 4071.654976306655,
+            "aboveVwap": null
+          },
+          {
+            "code": "2379",
+            "name": "瑞昱",
+            "price": null,
+            "pctChange": null,
+            "vwap": 740.9845679053979,
+            "aboveVwap": null
+          },
+          {
+            "code": "3661",
+            "name": "世芯-KY",
+            "price": null,
+            "pctChange": null,
+            "vwap": 4228.973982916245,
+            "aboveVwap": null
+          },
+          {
+            "code": "3443",
+            "name": "創意",
+            "price": null,
+            "pctChange": null,
+            "vwap": 6044.441859318121,
+            "aboveVwap": null
+          }
+        ]
+      },
+      {
+        "id": "compound_semi",
+        "name": "化合物半導體／砷化鎵",
+        "verified": true,
+        "classification": "資料不足",
+        "reason": "有效樣本數 1 檔，低於門檻 2 檔",
+        "upCount": 1,
+        "totalCount": 1,
+        "pctUp": null,
+        "pctAboveVwap": null,
+        "avgReturn": null,
+        "medianReturn": null,
+        "stocks": [
+          {
             "code": "3105",
             "name": "穩懋",
             "price": null,
             "pctChange": null,
-            "vwap": 534.233358762708,
+            "vwap": 534.3143603743938,
             "aboveVwap": null
           },
           {
             "code": "2455",
             "name": "全新",
-            "price": null,
-            "pctChange": null,
-            "vwap": 336.57964998106775,
-            "aboveVwap": null
+            "price": 347,
+            "pctChange": 0.09984152139461172,
+            "vwap": 336.8246761761475,
+            "aboveVwap": true
           },
           {
             "code": "8086",
             "name": "宏捷科",
             "price": null,
             "pctChange": null,
-            "vwap": 94.51102017784342,
+            "vwap": 94.53365397910524,
             "aboveVwap": null
           }
         ]
@@ -194,7 +194,7 @@
             "name": "廣達",
             "price": null,
             "pctChange": null,
-            "vwap": 276.3012174690894,
+            "vwap": 276.27512446888596,
             "aboveVwap": null
           },
           {
@@ -202,7 +202,7 @@
             "name": "緯創",
             "price": null,
             "pctChange": null,
-            "vwap": 167.84749951919895,
+            "vwap": 167.8746948415298,
             "aboveVwap": null
           },
           {
@@ -210,7 +210,7 @@
             "name": "緯穎",
             "price": null,
             "pctChange": null,
-            "vwap": 1724.9448442021737,
+            "vwap": 1722.9733194973228,
             "aboveVwap": null
           },
           {
@@ -218,7 +218,7 @@
             "name": "英業達",
             "price": null,
             "pctChange": null,
-            "vwap": 42.22261337753156,
+            "vwap": 42.21330304819404,
             "aboveVwap": null
           },
           {
@@ -226,7 +226,7 @@
             "name": "技嘉",
             "price": null,
             "pctChange": null,
-            "vwap": 269.00568669359876,
+            "vwap": 269.05884798513887,
             "aboveVwap": null
           },
           {
@@ -234,7 +234,7 @@
             "name": "鴻海",
             "price": null,
             "pctChange": null,
-            "vwap": 226.09556244338572,
+            "vwap": 226.12990752152194,
             "aboveVwap": null
           }
         ]
@@ -257,7 +257,7 @@
             "name": "奇鋐",
             "price": null,
             "pctChange": null,
-            "vwap": 2995.8158040292446,
+            "vwap": 2994.816298206145,
             "aboveVwap": null
           },
           {
@@ -265,7 +265,7 @@
             "name": "雙鴻",
             "price": null,
             "pctChange": null,
-            "vwap": 905.9463912819718,
+            "vwap": 906.2286818472755,
             "aboveVwap": null
           }
         ]
@@ -275,9 +275,9 @@
         "name": "PCB／載板",
         "verified": true,
         "classification": "資料不足",
-        "reason": "有效樣本數 1 檔，低於門檻 2 檔",
-        "upCount": 1,
-        "totalCount": 1,
+        "reason": "有效樣本數 0 檔，低於門檻 2 檔",
+        "upCount": 0,
+        "totalCount": 0,
         "pctUp": null,
         "pctAboveVwap": null,
         "avgReturn": null,
@@ -288,7 +288,7 @@
             "name": "欣興",
             "price": null,
             "pctChange": null,
-            "vwap": 768.0192190374919,
+            "vwap": 768.0495262878507,
             "aboveVwap": null
           },
           {
@@ -296,7 +296,7 @@
             "name": "南電",
             "price": null,
             "pctChange": null,
-            "vwap": 800.3479848496048,
+            "vwap": 800.384754419621,
             "aboveVwap": null
           },
           {
@@ -304,7 +304,7 @@
             "name": "景碩",
             "price": null,
             "pctChange": null,
-            "vwap": 613.1887007402075,
+            "vwap": 614.3387267421987,
             "aboveVwap": null
           },
           {
@@ -312,16 +312,16 @@
             "name": "金像電",
             "price": null,
             "pctChange": null,
-            "vwap": 1016.4213028420164,
+            "vwap": 1016.3579918398224,
             "aboveVwap": null
           },
           {
             "code": "2313",
             "name": "華通",
-            "price": 222.5,
-            "pctChange": 0.09876543209876543,
-            "vwap": 220.64757950758855,
-            "aboveVwap": true
+            "price": null,
+            "pctChange": null,
+            "vwap": 220.65378283417616,
+            "aboveVwap": null
           }
         ]
       },
@@ -343,24 +343,24 @@
             "name": "國巨",
             "price": null,
             "pctChange": null,
-            "vwap": 387.54353471869376,
+            "vwap": 387.6875402412769,
             "aboveVwap": null
           },
           {
             "code": "2492",
             "name": "華新科",
-            "price": null,
-            "pctChange": null,
-            "vwap": 249.25733102607495,
-            "aboveVwap": null
+            "price": 251.5,
+            "pctChange": 0.0982532751091703,
+            "vwap": 249.26197034231743,
+            "aboveVwap": true
           },
           {
             "code": "3026",
             "name": "禾伸堂",
-            "price": 426.5,
-            "pctChange": 0.09922680412371133,
-            "vwap": 417.8192192234185,
-            "aboveVwap": true
+            "price": null,
+            "pctChange": null,
+            "vwap": 416.0849628881327,
+            "aboveVwap": null
           }
         ]
       },
@@ -382,7 +382,7 @@
             "name": "友達",
             "price": null,
             "pctChange": null,
-            "vwap": 26.570474027312525,
+            "vwap": 26.574582137618503,
             "aboveVwap": null
           },
           {
@@ -390,7 +390,7 @@
             "name": "群創",
             "price": null,
             "pctChange": null,
-            "vwap": 36.00320812153466,
+            "vwap": 36.0246720737528,
             "aboveVwap": null
           }
         ]
@@ -400,9 +400,9 @@
         "name": "航運",
         "verified": true,
         "classification": "資料不足",
-        "reason": "有效樣本數 1 檔，低於門檻 2 檔",
-        "upCount": 1,
-        "totalCount": 1,
+        "reason": "有效樣本數 0 檔，低於門檻 2 檔",
+        "upCount": 0,
+        "totalCount": 0,
         "pctUp": null,
         "pctAboveVwap": null,
         "avgReturn": null,
@@ -413,7 +413,7 @@
             "name": "長榮",
             "price": null,
             "pctChange": null,
-            "vwap": 252.30070972609772,
+            "vwap": 252.376801756307,
             "aboveVwap": null
           },
           {
@@ -421,16 +421,16 @@
             "name": "陽明",
             "price": null,
             "pctChange": null,
-            "vwap": 55.6310299537471,
+            "vwap": 55.687008246108576,
             "aboveVwap": null
           },
           {
             "code": "2615",
             "name": "萬海",
-            "price": 100,
-            "pctChange": 0.030927835051546393,
-            "vwap": 98.4401744956206,
-            "aboveVwap": true
+            "price": null,
+            "pctChange": null,
+            "vwap": 98.54049511441728,
+            "aboveVwap": null
           }
         ]
       },
@@ -452,7 +452,7 @@
             "name": "富邦金",
             "price": null,
             "pctChange": null,
-            "vwap": 139.45372738029886,
+            "vwap": 139.4583539038714,
             "aboveVwap": null
           },
           {
@@ -460,7 +460,7 @@
             "name": "國泰金",
             "price": null,
             "pctChange": null,
-            "vwap": 101.76742256340846,
+            "vwap": 101.7760321632479,
             "aboveVwap": null
           },
           {
@@ -468,7 +468,7 @@
             "name": "中信金",
             "price": null,
             "pctChange": null,
-            "vwap": 67.91432487982166,
+            "vwap": 67.92280422404464,
             "aboveVwap": null
           }
         ]
@@ -491,7 +491,7 @@
             "name": "保瑞",
             "price": null,
             "pctChange": null,
-            "vwap": 282.0994092068917,
+            "vwap": 281.809136367934,
             "aboveVwap": null
           },
           {
@@ -499,7 +499,7 @@
             "name": "藥華藥",
             "price": null,
             "pctChange": null,
-            "vwap": 1258.9770291906532,
+            "vwap": 1259.0221795225202,
             "aboveVwap": null
           },
           {
@@ -507,7 +507,7 @@
             "name": "美時",
             "price": null,
             "pctChange": null,
-            "vwap": 113.3378523945772,
+            "vwap": 113.42860708717038,
             "aboveVwap": null
           }
         ]
@@ -530,7 +530,7 @@
             "name": "台塑",
             "price": null,
             "pctChange": null,
-            "vwap": 63.39546568491455,
+            "vwap": 63.412350439480726,
             "aboveVwap": null
           },
           {
@@ -538,7 +538,7 @@
             "name": "南亞",
             "price": null,
             "pctChange": null,
-            "vwap": 272.7323102132036,
+            "vwap": 272.8904963014755,
             "aboveVwap": null
           },
           {
@@ -546,7 +546,7 @@
             "name": "台化",
             "price": null,
             "pctChange": null,
-            "vwap": 66.89720637527148,
+            "vwap": 66.90928224233919,
             "aboveVwap": null
           }
         ]
@@ -569,7 +569,7 @@
             "name": "中鋼",
             "price": null,
             "pctChange": null,
-            "vwap": 17.877145504322964,
+            "vwap": 17.877108560885727,
             "aboveVwap": null
           },
           {
@@ -577,7 +577,7 @@
             "name": "中鴻",
             "price": null,
             "pctChange": null,
-            "vwap": 13.459678635135933,
+            "vwap": 13.461774295795047,
             "aboveVwap": null
           }
         ]
@@ -587,9 +587,9 @@
         "name": "電線電纜",
         "verified": true,
         "classification": "資料不足",
-        "reason": "有效樣本數 0 檔，低於門檻 2 檔",
-        "upCount": 0,
-        "totalCount": 0,
+        "reason": "有效樣本數 1 檔，低於門檻 2 檔",
+        "upCount": 1,
+        "totalCount": 1,
         "pctUp": null,
         "pctAboveVwap": null,
         "avgReturn": null,
@@ -598,17 +598,17 @@
           {
             "code": "1605",
             "name": "華新",
-            "price": null,
-            "pctChange": null,
-            "vwap": 30.769288602596127,
-            "aboveVwap": null
+            "price": 31,
+            "pctChange": 0.02310231023102308,
+            "vwap": 30.771850441681696,
+            "aboveVwap": true
           },
           {
             "code": "1609",
             "name": "大亞",
             "price": null,
             "pctChange": null,
-            "vwap": 28.094069289269747,
+            "vwap": 28.092883574038126,
             "aboveVwap": null
           },
           {
@@ -616,7 +616,7 @@
             "name": "宏泰",
             "price": null,
             "pctChange": null,
-            "vwap": 28.639841446717124,
+            "vwap": 28.632682628626927,
             "aboveVwap": null
           }
         ]
@@ -639,7 +639,7 @@
             "name": "華固",
             "price": null,
             "pctChange": null,
-            "vwap": 93.78394682281878,
+            "vwap": 93.78442215032481,
             "aboveVwap": null
           },
           {
@@ -647,7 +647,7 @@
             "name": "總太",
             "price": null,
             "pctChange": null,
-            "vwap": 12.025917031717288,
+            "vwap": 12.014837846361065,
             "aboveVwap": null
           },
           {
@@ -655,7 +655,7 @@
             "name": "興富發",
             "price": null,
             "pctChange": null,
-            "vwap": 37.68870300971382,
+            "vwap": 37.751172227856046,
             "aboveVwap": null
           }
         ]
@@ -678,7 +678,7 @@
             "name": "漢翔",
             "price": null,
             "pctChange": null,
-            "vwap": 49.38973362958749,
+            "vwap": 49.39101768869507,
             "aboveVwap": null
           }
         ]
@@ -699,17 +699,17 @@
           {
             "code": "2049",
             "name": "上銀",
-            "price": null,
-            "pctChange": null,
-            "vwap": 313.39725456655253,
-            "aboveVwap": null
+            "price": 305.5,
+            "pctChange": 0.014950166112956811,
+            "vwap": 313.6364493548992,
+            "aboveVwap": false
           },
           {
             "code": "2359",
             "name": "所羅門",
             "price": null,
             "pctChange": null,
-            "vwap": 88.86928435641474,
+            "vwap": 88.87097629056849,
             "aboveVwap": null
           },
           {
@@ -717,16 +717,16 @@
             "name": "直得",
             "price": null,
             "pctChange": null,
-            "vwap": 113.60983684932621,
+            "vwap": 113.61776131932395,
             "aboveVwap": null
           },
           {
             "code": "2308",
             "name": "台達電",
-            "price": 1175,
-            "pctChange": 0.008583690987124463,
-            "vwap": 1172.2459887173013,
-            "aboveVwap": true
+            "price": null,
+            "pctChange": null,
+            "vwap": 1172.176792980048,
+            "aboveVwap": null
           }
         ]
       },
@@ -748,7 +748,7 @@
             "name": "華城",
             "price": null,
             "pctChange": null,
-            "vwap": 558.5226877537291,
+            "vwap": 558.164102219412,
             "aboveVwap": null
           },
           {
@@ -756,7 +756,7 @@
             "name": "士電",
             "price": null,
             "pctChange": null,
-            "vwap": 168.35208124532565,
+            "vwap": 168.2354730999393,
             "aboveVwap": null
           },
           {
@@ -764,7 +764,7 @@
             "name": "亞力",
             "price": null,
             "pctChange": null,
-            "vwap": 81.89780396923507,
+            "vwap": 81.89482096257173,
             "aboveVwap": null
           },
           {
@@ -772,7 +772,7 @@
             "name": "中興電",
             "price": null,
             "pctChange": null,
-            "vwap": 143.4990542440424,
+            "vwap": 143.4967800745505,
             "aboveVwap": null
           }
         ]
@@ -795,7 +795,7 @@
             "name": "智邦",
             "price": null,
             "pctChange": null,
-            "vwap": 1640.4822560450168,
+            "vwap": 1641.0067203664446,
             "aboveVwap": null
           },
           {
@@ -803,7 +803,7 @@
             "name": "中磊",
             "price": null,
             "pctChange": null,
-            "vwap": 70.25052737842363,
+            "vwap": 70.4226273033169,
             "aboveVwap": null
           },
           {
@@ -811,7 +811,7 @@
             "name": "啟碁",
             "price": null,
             "pctChange": null,
-            "vwap": 219.1597930738148,
+            "vwap": 219.165833415963,
             "aboveVwap": null
           }
         ]
@@ -834,7 +834,7 @@
             "name": "華星光",
             "price": null,
             "pctChange": null,
-            "vwap": 313.70543079777246,
+            "vwap": 313.9706678431304,
             "aboveVwap": null
           },
           {
@@ -842,7 +842,7 @@
             "name": "上詮",
             "price": null,
             "pctChange": null,
-            "vwap": 306.89016360845164,
+            "vwap": 306.9240687926375,
             "aboveVwap": null
           },
           {
@@ -850,7 +850,7 @@
             "name": "波若威",
             "price": null,
             "pctChange": null,
-            "vwap": 406.61250945888355,
+            "vwap": 406.541955924837,
             "aboveVwap": null
           }
         ]
@@ -860,9 +860,9 @@
         "name": "矽光子",
         "verified": true,
         "classification": "資料不足",
-        "reason": "有效樣本數 1 檔，低於門檻 2 檔",
-        "upCount": 1,
-        "totalCount": 1,
+        "reason": "有效樣本數 0 檔，低於門檻 2 檔",
+        "upCount": 0,
+        "totalCount": 0,
         "pctUp": null,
         "pctAboveVwap": null,
         "avgReturn": null,
@@ -871,17 +871,17 @@
           {
             "code": "2330",
             "name": "台積電",
-            "price": 2305,
-            "pctChange": 0.010964912280701754,
-            "vwap": 2289.3839926485252,
-            "aboveVwap": true
+            "price": null,
+            "pctChange": null,
+            "vwap": 2289.8398813008603,
+            "aboveVwap": null
           },
           {
             "code": "2345",
             "name": "智邦",
             "price": null,
             "pctChange": null,
-            "vwap": 1640.4822560450168,
+            "vwap": 1641.0067203664446,
             "aboveVwap": null
           },
           {
@@ -897,7 +897,7 @@
             "name": "眾達-KY",
             "price": null,
             "pctChange": null,
-            "vwap": 147.83251164030622,
+            "vwap": 147.79546603620904,
             "aboveVwap": null
           },
           {
@@ -905,7 +905,7 @@
             "name": "汎銓",
             "price": null,
             "pctChange": null,
-            "vwap": 375.50899506270065,
+            "vwap": 375.5799779804971,
             "aboveVwap": null
           }
         ]
@@ -928,7 +928,7 @@
             "name": "貿聯-KY",
             "price": null,
             "pctChange": null,
-            "vwap": 1775.6972082066575,
+            "vwap": 1780.3733637320565,
             "aboveVwap": null
           },
           {
@@ -944,7 +944,7 @@
             "name": "同致",
             "price": null,
             "pctChange": null,
-            "vwap": 29.351085907931,
+            "vwap": 29.373190614827095,
             "aboveVwap": null
           }
         ]
@@ -975,7 +975,7 @@
             "name": "鳳凰",
             "price": null,
             "pctChange": null,
-            "vwap": 38.997502877811385,
+            "vwap": 39.004150705778144,
             "aboveVwap": null
           }
         ]
@@ -998,7 +998,7 @@
             "name": "統一",
             "price": null,
             "pctChange": null,
-            "vwap": 77.31098036940092,
+            "vwap": 77.3664765088049,
             "aboveVwap": null
           },
           {
@@ -1006,7 +1006,7 @@
             "name": "統一超",
             "price": null,
             "pctChange": null,
-            "vwap": 205.0005284395704,
+            "vwap": 204.891401261973,
             "aboveVwap": null
           }
         ]
@@ -1029,7 +1029,7 @@
             "name": "元大台灣50",
             "price": null,
             "pctChange": null,
-            "vwap": 97.78001059542387,
+            "vwap": 97.79900605972253,
             "aboveVwap": null
           },
           {
@@ -1037,7 +1037,7 @@
             "name": "元大高股息",
             "price": null,
             "pctChange": null,
-            "vwap": 48.88579797875452,
+            "vwap": 48.8944048842002,
             "aboveVwap": null
           }
         ]
