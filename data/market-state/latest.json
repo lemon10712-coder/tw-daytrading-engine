@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "entry": {
-    "generated_at_taipei": "2026-12-07 09:00:55",
+    "generated_at_taipei": "2026-12-07 09:30:52",
     "trading_day": {
       "date": "2026-12-07",
       "isTradingDay": true,
@@ -14,8 +14,8 @@
       "reason": "國際方向為偏多、台股方向為偏空，兩層訊號衝突",
       "intl": {
         "direction": "偏多",
-        "reason": "11 項國際指標中 5 項上漲、2 項下跌，平均漲跌幅 1.17%",
-        "avgReturn": 0.01170446169077543,
+        "reason": "11 項國際指標中 5 項上漲、2 項下跌，平均漲跌幅 1.22%",
+        "avgReturn": 0.01222722917552062,
         "signals": [
           {
             "name": "道瓊工業指數",
@@ -84,9 +84,9 @@
           {
             "name": "美元指數",
             "symbol": "DX-Y.NYB",
-            "price": 104.948,
+            "price": 104.92,
             "previousClose": 104.72,
-            "pctChange": 0.0021772345301756535,
+            "pctChange": 0.0019098548510313488,
             "state": "flat"
           },
           {
@@ -100,31 +100,31 @@
           {
             "name": "原油",
             "symbol": "CL=F",
-            "price": 83.13,
+            "price": 83.65,
             "previousClose": 86.41,
-            "pctChange": -0.037958569609998855,
+            "pctChange": -0.031940747598657455,
             "state": "down"
           }
         ]
       },
       "taiwan": {
         "direction": "偏空",
-        "reason": "加權指數 -1.39%",
-        "avgReturn": -0.013880102185746613,
+        "reason": "加權指數 -5.92%",
+        "avgReturn": -0.059209379673201994,
         "signals": [
           {
             "name": "加權指數",
-            "pctChange": -0.013880102185746613,
+            "pctChange": -0.059209379673201994,
             "state": "down"
           }
         ],
-        "txBasisNote": "台指期基差 -0.13%，接近平盤"
+        "txBasisNote": "台指期正價差 0.43%"
       }
     },
     "intl": {
       "direction": "偏多",
-      "reason": "11 項國際指標中 5 項上漲、2 項下跌，平均漲跌幅 1.17%",
-      "avgReturn": 0.01170446169077543,
+      "reason": "11 項國際指標中 5 項上漲、2 項下跌，平均漲跌幅 1.22%",
+      "avgReturn": 0.01222722917552062,
       "signals": [
         {
           "name": "道瓊工業指數",
@@ -193,9 +193,9 @@
         {
           "name": "美元指數",
           "symbol": "DX-Y.NYB",
-          "price": 104.948,
+          "price": 104.92,
           "previousClose": 104.72,
-          "pctChange": 0.0021772345301756535,
+          "pctChange": 0.0019098548510313488,
           "state": "flat"
         },
         {
@@ -209,131 +209,131 @@
         {
           "name": "原油",
           "symbol": "CL=F",
-          "price": 83.13,
+          "price": 83.65,
           "previousClose": 86.41,
-          "pctChange": -0.037958569609998855,
+          "pctChange": -0.031940747598657455,
           "state": "down"
         }
       ]
     },
     "taiwan": {
       "direction": "偏空",
-      "reason": "加權指數 -1.39%",
-      "avgReturn": -0.013880102185746613,
+      "reason": "加權指數 -5.92%",
+      "avgReturn": -0.059209379673201994,
       "signals": [
         {
           "name": "加權指數",
-          "pctChange": -0.013880102185746613,
+          "pctChange": -0.059209379673201994,
           "state": "down"
         }
       ],
-      "txBasisNote": "台指期基差 -0.13%，接近平盤"
+      "txBasisNote": "台指期正價差 0.43%"
     },
     "tx_futures_raw": [
       {
         "symbolId": "TXF-S",
         "name": "臺指現貨",
         "status": "",
-        "last": 40107,
+        "last": 39110.25,
         "open": null,
         "high": null,
-        "low": 40055.86,
+        "low": 38905.65,
         "ref": 40963.46,
         "limitUp": null,
         "limitDown": null,
         "openInterest": null,
         "quoteDate": "2026-12-07",
-        "quoteTime": "090100"
+        "quoteTime": "093035"
       },
       {
         "symbolId": "TXFL6-F",
         "name": "臺指期126",
         "status": "",
-        "last": 40056,
+        "last": 39279,
         "open": 40223,
         "high": 40508,
-        "low": 40045,
+        "low": 38992,
         "ref": 40682,
         "limitUp": 44750,
         "limitDown": 36614,
         "openInterest": null,
         "quoteDate": "2026-12-07",
-        "quoteTime": "090102"
+        "quoteTime": "093030"
       },
       {
         "symbolId": "TXFA7-F",
         "name": "臺指期017",
         "status": "",
-        "last": 40218,
+        "last": 39398,
         "open": 40347,
         "high": 40547,
-        "low": 40188,
+        "low": 39128,
         "ref": 40787,
         "limitUp": 44865,
         "limitDown": 36709,
         "openInterest": null,
         "quoteDate": "2026-12-07",
-        "quoteTime": "090050"
+        "quoteTime": "093028"
       },
       {
         "symbolId": "TXFB7-F",
         "name": "臺指期027",
         "status": "",
-        "last": 40306,
+        "last": 39400,
         "open": 40409,
         "high": 40502,
-        "low": 40306,
+        "low": 39400,
         "ref": 40928,
         "limitUp": 45020,
         "limitDown": 36836,
         "openInterest": null,
         "quoteDate": "2026-12-07",
-        "quoteTime": "090047"
+        "quoteTime": "092353"
       },
       {
         "symbolId": "TXFC7-F",
         "name": "臺指期037",
         "status": "",
-        "last": null,
-        "open": null,
-        "high": null,
-        "low": null,
+        "last": 39489,
+        "open": 39500,
+        "high": 39500,
+        "low": 39489,
         "ref": 41037,
         "limitUp": 45140,
         "limitDown": 36934,
         "openInterest": null,
         "quoteDate": "2026-12-07",
-        "quoteTime": null
+        "quoteTime": "092408"
       },
       {
         "symbolId": "TXFF7-F",
         "name": "臺指期067",
         "status": "",
-        "last": null,
-        "open": null,
-        "high": null,
-        "low": null,
+        "last": 39775,
+        "open": 39882,
+        "high": 39992,
+        "low": 39752,
         "ref": 41345,
         "limitUp": 45479,
         "limitDown": 37211,
         "openInterest": null,
         "quoteDate": "2026-12-07",
-        "quoteTime": null
+        "quoteTime": "092258"
       },
       {
         "symbolId": "TXFI7-F",
         "name": "臺指期097",
         "status": "",
-        "last": null,
-        "open": null,
-        "high": null,
-        "low": null,
+        "last": 39800,
+        "open": 39800,
+        "high": 39800,
+        "low": 39800,
         "ref": 41273,
         "limitUp": 45400,
         "limitDown": 37146,
         "openInterest": null,
         "quoteDate": "2026-12-07",
-        "quoteTime": null
+        "quoteTime": "090825"
       }
     ]
   }
