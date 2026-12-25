@@ -2,12 +2,12 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "entry": {
-    "generated_at_taipei": "2026-12-25 10:01:00",
+    "generated_at_taipei": "2026-12-25 10:10:42",
     "trading_day": {
       "date": "2026-12-25",
-      "isTradingDay": null,
-      "reason": "無法查證：TWSE 假日行事曆 API 呼叫失敗（fetch failed）。已知非週末，但實際是否臨時休市（例如颱風）無法確認",
-      "source": "fetch_failed"
+      "isTradingDay": true,
+      "reason": null,
+      "source": "twse_openapi"
     },
     "market_state": {
       "state": "觀望",
