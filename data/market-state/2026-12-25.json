@@ -3681,6 +3681,236 @@
         "txBasisNote": null
       },
       "tx_futures_raw": []
+    },
+    {
+      "generated_at_taipei": "2026-12-25 10:20:46",
+      "trading_day": {
+        "date": "2026-12-25",
+        "isTradingDay": true,
+        "reason": null,
+        "source": "twse_openapi"
+      },
+      "market_state": {
+        "state": "觀望",
+        "reason": "國際方向為中性、台股方向為偏空，兩層訊號衝突",
+        "intl": {
+          "direction": "中性",
+          "reason": "11 項國際指標中 5 項上漲、5 項下跌，平均漲跌幅 -1.03%",
+          "avgReturn": -0.010297344217270394,
+          "signals": [
+            {
+              "name": "道瓊工業指數",
+              "symbol": "^DJI",
+              "price": 50539.15,
+              "previousClose": 48973.79,
+              "pctChange": 0.03196321950986437,
+              "state": "up"
+            },
+            {
+              "name": "S&P 500",
+              "symbol": "^GSPC",
+              "price": 7430.93,
+              "previousClose": 7196.6,
+              "pctChange": 0.03256120946002278,
+              "state": "up"
+            },
+            {
+              "name": "Nasdaq",
+              "symbol": "^IXIC",
+              "price": 25187.15,
+              "previousClose": 24420.18,
+              "pctChange": 0.03140722140459248,
+              "state": "up"
+            },
+            {
+              "name": "費城半導體指數",
+              "symbol": "^SOX",
+              "price": 9743.253,
+              "previousClose": 10180.03,
+              "pctChange": -0.042905276310580616,
+              "state": "down"
+            },
+            {
+              "name": "NVIDIA",
+              "symbol": "NVDA",
+              "price": 141.83,
+              "previousClose": 137.77,
+              "pctChange": 0.029469405530957407,
+              "state": "up"
+            },
+            {
+              "name": "AMD",
+              "symbol": "AMD",
+              "price": 481.1,
+              "previousClose": 507.18,
+              "pctChange": -0.05142158602468548,
+              "state": "down"
+            },
+            {
+              "name": "Micron",
+              "symbol": "MU",
+              "price": 760.19,
+              "previousClose": 859.81,
+              "pctChange": -0.11586280689919853,
+              "state": "down"
+            },
+            {
+              "name": "台積電ADR",
+              "symbol": "TSM",
+              "price": 348.11,
+              "previousClose": 357.07,
+              "pctChange": -0.025093118996275185,
+              "state": "down"
+            },
+            {
+              "name": "美元指數",
+              "symbol": "DX-Y.NYB",
+              "price": 106.064,
+              "previousClose": 106.16,
+              "pctChange": -0.0009042954031650682,
+              "state": "flat"
+            },
+            {
+              "name": "美國10年期公債殖利率",
+              "symbol": "^TNX",
+              "price": 5.028,
+              "previousClose": 4.979,
+              "pctChange": 0.009841333601124621,
+              "state": "up"
+            },
+            {
+              "name": "原油",
+              "symbol": "CL=F",
+              "price": 80.93,
+              "previousClose": 81.94,
+              "pctChange": -0.012326092262631082,
+              "state": "down"
+            }
+          ]
+        },
+        "taiwan": {
+          "direction": "偏空",
+          "reason": "加權指數 -1.03%",
+          "avgReturn": -0.010337853412485467,
+          "signals": [
+            {
+              "name": "加權指數",
+              "pctChange": -0.010337853412485467,
+              "state": "down"
+            }
+          ],
+          "txBasisNote": null
+        }
+      },
+      "intl": {
+        "direction": "中性",
+        "reason": "11 項國際指標中 5 項上漲、5 項下跌，平均漲跌幅 -1.03%",
+        "avgReturn": -0.010297344217270394,
+        "signals": [
+          {
+            "name": "道瓊工業指數",
+            "symbol": "^DJI",
+            "price": 50539.15,
+            "previousClose": 48973.79,
+            "pctChange": 0.03196321950986437,
+            "state": "up"
+          },
+          {
+            "name": "S&P 500",
+            "symbol": "^GSPC",
+            "price": 7430.93,
+            "previousClose": 7196.6,
+            "pctChange": 0.03256120946002278,
+            "state": "up"
+          },
+          {
+            "name": "Nasdaq",
+            "symbol": "^IXIC",
+            "price": 25187.15,
+            "previousClose": 24420.18,
+            "pctChange": 0.03140722140459248,
+            "state": "up"
+          },
+          {
+            "name": "費城半導體指數",
+            "symbol": "^SOX",
+            "price": 9743.253,
+            "previousClose": 10180.03,
+            "pctChange": -0.042905276310580616,
+            "state": "down"
+          },
+          {
+            "name": "NVIDIA",
+            "symbol": "NVDA",
+            "price": 141.83,
+            "previousClose": 137.77,
+            "pctChange": 0.029469405530957407,
+            "state": "up"
+          },
+          {
+            "name": "AMD",
+            "symbol": "AMD",
+            "price": 481.1,
+            "previousClose": 507.18,
+            "pctChange": -0.05142158602468548,
+            "state": "down"
+          },
+          {
+            "name": "Micron",
+            "symbol": "MU",
+            "price": 760.19,
+            "previousClose": 859.81,
+            "pctChange": -0.11586280689919853,
+            "state": "down"
+          },
+          {
+            "name": "台積電ADR",
+            "symbol": "TSM",
+            "price": 348.11,
+            "previousClose": 357.07,
+            "pctChange": -0.025093118996275185,
+            "state": "down"
+          },
+          {
+            "name": "美元指數",
+            "symbol": "DX-Y.NYB",
+            "price": 106.064,
+            "previousClose": 106.16,
+            "pctChange": -0.0009042954031650682,
+            "state": "flat"
+          },
+          {
+            "name": "美國10年期公債殖利率",
+            "symbol": "^TNX",
+            "price": 5.028,
+            "previousClose": 4.979,
+            "pctChange": 0.009841333601124621,
+            "state": "up"
+          },
+          {
+            "name": "原油",
+            "symbol": "CL=F",
+            "price": 80.93,
+            "previousClose": 81.94,
+            "pctChange": -0.012326092262631082,
+            "state": "down"
+          }
+        ]
+      },
+      "taiwan": {
+        "direction": "偏空",
+        "reason": "加權指數 -1.03%",
+        "avgReturn": -0.010337853412485467,
+        "signals": [
+          {
+            "name": "加權指數",
+            "pctChange": -0.010337853412485467,
+            "state": "down"
+          }
+        ],
+        "txBasisNote": null
+      },
+      "tx_futures_raw": []
     }
   ]
 }
