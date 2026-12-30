@@ -5377,6 +5377,342 @@
           "quoteTime": null
         }
       ]
+    },
+    {
+      "generated_at_taipei": "2026-12-30 10:20:47",
+      "trading_day": {
+        "date": "2026-12-30",
+        "isTradingDay": true,
+        "reason": null,
+        "source": "twse_openapi"
+      },
+      "market_state": {
+        "state": "觀望",
+        "reason": "國際方向為偏空、台股方向為偏多，兩層訊號衝突",
+        "intl": {
+          "direction": "偏空",
+          "reason": "11 項國際指標中 4 項上漲、7 項下跌，平均漲跌幅 -2.49%",
+          "avgReturn": -0.02486042932259198,
+          "signals": [
+            {
+              "name": "道瓊工業指數",
+              "symbol": "^DJI",
+              "price": 50455.94,
+              "previousClose": 49799.83,
+              "pctChange": 0.013174944573103975,
+              "state": "up"
+            },
+            {
+              "name": "S&P 500",
+              "symbol": "^GSPC",
+              "price": 7393.4,
+              "previousClose": 7349.16,
+              "pctChange": 0.00601973558882917,
+              "state": "up"
+            },
+            {
+              "name": "Nasdaq",
+              "symbol": "^IXIC",
+              "price": 24936.332,
+              "previousClose": 25017.28,
+              "pctChange": -0.0032356834955678763,
+              "state": "down"
+            },
+            {
+              "name": "費城半導體指數",
+              "symbol": "^SOX",
+              "price": 9634.797,
+              "previousClose": 10125.62,
+              "pctChange": -0.04847337743269057,
+              "state": "down"
+            },
+            {
+              "name": "NVIDIA",
+              "symbol": "NVDA",
+              "price": 140.11,
+              "previousClose": 141.44,
+              "pctChange": -0.009403280542986312,
+              "state": "down"
+            },
+            {
+              "name": "AMD",
+              "symbol": "AMD",
+              "price": 476.95,
+              "previousClose": 504.94,
+              "pctChange": -0.055432328593496276,
+              "state": "down"
+            },
+            {
+              "name": "Micron",
+              "symbol": "MU",
+              "price": 712.35,
+              "previousClose": 800,
+              "pctChange": -0.10956249999999997,
+              "state": "down"
+            },
+            {
+              "name": "台積電ADR",
+              "symbol": "TSM",
+              "price": 342.59,
+              "previousClose": 358.04,
+              "pctChange": -0.043151603172829976,
+              "state": "down"
+            },
+            {
+              "name": "美元指數",
+              "symbol": "DX-Y.NYB",
+              "price": 106.773,
+              "previousClose": 106.37,
+              "pctChange": 0.003788662216790369,
+              "state": "up"
+            },
+            {
+              "name": "美國10年期公債殖利率",
+              "symbol": "^TNX",
+              "price": 5.064,
+              "previousClose": 5.011,
+              "pctChange": 0.010576731191378953,
+              "state": "up"
+            },
+            {
+              "name": "原油",
+              "symbol": "CL=F",
+              "price": 78.22,
+              "previousClose": 81.29,
+              "pctChange": -0.03776602288104327,
+              "state": "down"
+            }
+          ]
+        },
+        "taiwan": {
+          "direction": "偏多",
+          "reason": "加權指數 3.54%",
+          "avgReturn": 0.03543600636739496,
+          "signals": [
+            {
+              "name": "加權指數",
+              "pctChange": 0.03543600636739496,
+              "state": "up"
+            }
+          ],
+          "txBasisNote": "台指期正價差 0.48%"
+        }
+      },
+      "intl": {
+        "direction": "偏空",
+        "reason": "11 項國際指標中 4 項上漲、7 項下跌，平均漲跌幅 -2.49%",
+        "avgReturn": -0.02486042932259198,
+        "signals": [
+          {
+            "name": "道瓊工業指數",
+            "symbol": "^DJI",
+            "price": 50455.94,
+            "previousClose": 49799.83,
+            "pctChange": 0.013174944573103975,
+            "state": "up"
+          },
+          {
+            "name": "S&P 500",
+            "symbol": "^GSPC",
+            "price": 7393.4,
+            "previousClose": 7349.16,
+            "pctChange": 0.00601973558882917,
+            "state": "up"
+          },
+          {
+            "name": "Nasdaq",
+            "symbol": "^IXIC",
+            "price": 24936.332,
+            "previousClose": 25017.28,
+            "pctChange": -0.0032356834955678763,
+            "state": "down"
+          },
+          {
+            "name": "費城半導體指數",
+            "symbol": "^SOX",
+            "price": 9634.797,
+            "previousClose": 10125.62,
+            "pctChange": -0.04847337743269057,
+            "state": "down"
+          },
+          {
+            "name": "NVIDIA",
+            "symbol": "NVDA",
+            "price": 140.11,
+            "previousClose": 141.44,
+            "pctChange": -0.009403280542986312,
+            "state": "down"
+          },
+          {
+            "name": "AMD",
+            "symbol": "AMD",
+            "price": 476.95,
+            "previousClose": 504.94,
+            "pctChange": -0.055432328593496276,
+            "state": "down"
+          },
+          {
+            "name": "Micron",
+            "symbol": "MU",
+            "price": 712.35,
+            "previousClose": 800,
+            "pctChange": -0.10956249999999997,
+            "state": "down"
+          },
+          {
+            "name": "台積電ADR",
+            "symbol": "TSM",
+            "price": 342.59,
+            "previousClose": 358.04,
+            "pctChange": -0.043151603172829976,
+            "state": "down"
+          },
+          {
+            "name": "美元指數",
+            "symbol": "DX-Y.NYB",
+            "price": 106.773,
+            "previousClose": 106.37,
+            "pctChange": 0.003788662216790369,
+            "state": "up"
+          },
+          {
+            "name": "美國10年期公債殖利率",
+            "symbol": "^TNX",
+            "price": 5.064,
+            "previousClose": 5.011,
+            "pctChange": 0.010576731191378953,
+            "state": "up"
+          },
+          {
+            "name": "原油",
+            "symbol": "CL=F",
+            "price": 78.22,
+            "previousClose": 81.29,
+            "pctChange": -0.03776602288104327,
+            "state": "down"
+          }
+        ]
+      },
+      "taiwan": {
+        "direction": "偏多",
+        "reason": "加權指數 3.54%",
+        "avgReturn": 0.03543600636739496,
+        "signals": [
+          {
+            "name": "加權指數",
+            "pctChange": 0.03543600636739496,
+            "state": "up"
+          }
+        ],
+        "txBasisNote": "台指期正價差 0.48%"
+      },
+      "tx_futures_raw": [
+        {
+          "symbolId": "TXF-S",
+          "name": "臺指現貨",
+          "status": "",
+          "last": 38540.13,
+          "open": 38718.55,
+          "high": 38718.55,
+          "low": 38373.31,
+          "ref": 38774.44,
+          "limitUp": null,
+          "limitDown": null,
+          "openInterest": null,
+          "quoteDate": "2026-12-30",
+          "quoteTime": "102235"
+        },
+        {
+          "symbolId": "TXFA7-F",
+          "name": "臺指期017",
+          "status": "",
+          "last": 38724,
+          "open": 38856,
+          "high": 38984,
+          "low": 38580,
+          "ref": 39079,
+          "limitUp": 42986,
+          "limitDown": 35172,
+          "openInterest": null,
+          "quoteDate": "2026-12-30",
+          "quoteTime": "102238"
+        },
+        {
+          "symbolId": "TXFB7-F",
+          "name": "臺指期027",
+          "status": "",
+          "last": 38840,
+          "open": 38967,
+          "high": 39052,
+          "low": 38788,
+          "ref": 39200,
+          "limitUp": 43120,
+          "limitDown": 35280,
+          "openInterest": null,
+          "quoteDate": "2026-12-30",
+          "quoteTime": "102020"
+        },
+        {
+          "symbolId": "TXFC7-F",
+          "name": "臺指期037",
+          "status": "",
+          "last": 38950,
+          "open": 39028,
+          "high": 39070,
+          "low": 38950,
+          "ref": 39318,
+          "limitUp": 43249,
+          "limitDown": 35387,
+          "openInterest": null,
+          "quoteDate": "2026-12-30",
+          "quoteTime": "102020"
+        },
+        {
+          "symbolId": "TXFF7-F",
+          "name": "臺指期067",
+          "status": "",
+          "last": null,
+          "open": null,
+          "high": null,
+          "low": null,
+          "ref": 39661,
+          "limitUp": 43627,
+          "limitDown": 35695,
+          "openInterest": null,
+          "quoteDate": "2026-12-30",
+          "quoteTime": null
+        },
+        {
+          "symbolId": "TXFI7-F",
+          "name": "臺指期097",
+          "status": "",
+          "last": null,
+          "open": null,
+          "high": null,
+          "low": null,
+          "ref": 39596,
+          "limitUp": 43555,
+          "limitDown": 35637,
+          "openInterest": null,
+          "quoteDate": "2026-12-30",
+          "quoteTime": null
+        },
+        {
+          "symbolId": "TXFL7-F",
+          "name": "臺指期127",
+          "status": "",
+          "last": null,
+          "open": null,
+          "high": null,
+          "low": null,
+          "ref": 39973,
+          "limitUp": 43970,
+          "limitDown": 35976,
+          "openInterest": null,
+          "quoteDate": "2026-12-30",
+          "quoteTime": null
+        }
+      ]
     }
   ]
 }
